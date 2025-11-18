@@ -1,13 +1,5 @@
 # Langflow AI-Powered Research Assistant with Langfuse Observability
 
-[![Langflow](https://img.shields.io/badge/Langflow-1.0.45+-blue.svg)](https://github.com/langflow-ai/langflow)
-
-[![Docker](https://img.shields.io/badge/Docker-Compose-2496ED.svg)](https://docs.docker.com/compose/)
-
-[![Langfuse](https://img.shields.io/badge/Langfuse-2.0-orange.svg)](https://github.com/langfuse/langfuse)
-
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-
 ## 📋 Table of Contents
 
 - [Overview](#overview)
