@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+
+# Langflow
+langflow-config-dir/*
+!langflow-config-dir/.gitkeep
+*.db
+*.db-journal
+.langflow
+
+# Docker
+.env.local
+*.log
+docker-compose.override.yml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cursor/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# API Keys and Secrets (IMPORTANT)
+*.key
+secrets/
+.env.production
+*_secret*
+*_password*
+
+# Temporary Files
+*.tmp
+*.temp
+temp/
+tmp/
+
